@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Slack: anttikuokkanen / Github: anttikuokkanen
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
