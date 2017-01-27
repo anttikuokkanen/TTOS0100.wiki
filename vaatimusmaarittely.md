@@ -47,6 +47,8 @@
 
 ![](https://i.imgur.com/PoYD7kX.png)
 
+## Profiilikuvaukset (Profile descriptions)
+
 ## Asiakaspolku (Customer Journey)
 
 
