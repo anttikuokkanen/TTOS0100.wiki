@@ -2,7 +2,7 @@
 
 
 ## Sisällysluettelo
-
+* [Testisivu](testisivu)
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
@@ -49,13 +49,9 @@
 
 ## Profiilikuvaukset (Profile descriptions)
 
-%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22image%3Bhtml%3D1%3BlabelBackgroundColor%3D%23ffffff%3Bimage%3Dimg%2Flib%2Fclip_art%2Fpeople%2FTech_Man_128x128.png%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%2239%22%20y%3D%2290%22%20width%3D%2280%22%20height%3D%2280%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E
 
 ## Asiakaspolku (Customer Journey)
 
-
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
@@ -73,8 +69,6 @@
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
