@@ -173,7 +173,6 @@
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
@@ -192,7 +191,6 @@
 
 ER-kaavio
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Testauksen vaatimukset (Testing requirements)
