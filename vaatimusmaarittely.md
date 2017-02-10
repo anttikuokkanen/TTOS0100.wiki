@@ -100,8 +100,8 @@
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Opinnäytetyöaihe-ehdotuksen hyväksyntä sähköisesti | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
@@ -114,8 +114,8 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Sivu latautuu alle 500ms | Suorituskyky | Kuka vastaa | 
+| REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä | Suorituskyky | Kuka vastaa | 
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus?
@@ -123,7 +123,7 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Säännölliset varmuuskopiot | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
@@ -133,8 +133,8 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | HTTPS käytössä | Tietoturva | Kuka vastaa | 
+| REQ00x | Sivustolle kirjautuminen | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
