@@ -69,11 +69,12 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Opinnäytetyöprosessin etenemistä on mahdollista seurata tuotteen avulla | Mikä osa-alue | Kuka vastaa | 
+| GENREQ002 | Tuote on selkeä ja helppokäyttöinen | Mikä osa-alue | Kuka vastaa | 
+| GENREQ003 | Vain oikeutetut käyttäjät pystyvät käyttämään tuotetta | Mikä osa-alue | Kuka vastaa | 
+| GENREQ004 | Tuotteella on tuki eri käyttöalustoille | Mikä osa-alue | Kuka vastaa | 
+| GENREQ005 | Tuotteen käyttö ei ole rajoitettu käyttöpaikkaan | Mikä osa-alue | Kuka vastaa |
+| GENREQ006 | Opinnäytetyön arviointi digitalisoituu täysin | Mikä osa-alue | Kuka vastaa | 
 
 
 
@@ -98,7 +99,7 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Opinnäytetyön esitys sähköisesti | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Opinnäytetyöaihe-ehdotuksen hyväksyntä sähköisesti | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
