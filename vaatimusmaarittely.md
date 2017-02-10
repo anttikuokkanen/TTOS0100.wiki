@@ -102,8 +102,8 @@
 | REQ001 | Opinnäytetyöaihe-ehdotuksen hyväksyntä sähköisesti | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ004 | Kirjautunut ohjaaja näkee ohjattavan oppilaansa työn tilan | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Kirjautunut oppilas näkee oman työnsä tilan | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
