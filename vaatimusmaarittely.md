@@ -135,7 +135,7 @@
 |:-:|:-:|:-:|:-:|
 | REQ00x | HTTPS käytössä | Tietoturva | Kuka vastaa | 
 | REQ00x | Sivustolle kirjautuminen | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Vahva suojaus palvelunestohyökkäyksiä vastaan | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
