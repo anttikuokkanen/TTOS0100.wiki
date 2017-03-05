@@ -19,12 +19,12 @@
 
 ## Johdatus
 
-
+Työn tarkoituksena on tuottaa sapluuna opinnäytetöiden arviointijärjestelmän toteutukseen. 
 
 
 ### Palvelukuvaus
 
- 
+
 
 ### Vaatimusmäärittelytyön tilaaja
 
