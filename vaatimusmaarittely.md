@@ -40,6 +40,7 @@ Työn tarkoituksena on tuottaa sapluuna opinnäytetöiden arviointijärjestelmä
 
 ## Sidosryhmäkuva (Stakeholder map)
 
+[Tästä sidosryhmiin](https://github.com/anttikuokkanen/TTOS0100/wiki/sidosryhm%C3%A4t)
 
 ![](https://i.imgur.com/PoYD7kX.png)
 
