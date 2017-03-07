@@ -3,7 +3,6 @@
 
 ## Sisällysluettelo
 * [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Profiilikuvaukset](profiilikuvaukset)
 * [Asiakaspolku]()
