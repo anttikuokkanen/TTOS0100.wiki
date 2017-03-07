@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 * [Asiakastarina]()
-* [Sidosryhmäkuva](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
+* [Sidosryhmät](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Profiilikuvaukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#profiilikuvaukset-profile-descriptions)
 * [Asiakaspolku](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus]()
@@ -38,7 +38,7 @@ Työn tarkoituksena on tuottaa sapluuna opinnäytetöiden arviointijärjestelmä
 
 
 
-## Sidosryhmäkuva (Stakeholder map)
+## Sidosryhmät
 
 [Tästä sidosryhmiin](https://github.com/anttikuokkanen/TTOS0100/wiki/sidosryhm%C3%A4t)
 
