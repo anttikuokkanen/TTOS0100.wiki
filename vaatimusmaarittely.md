@@ -4,8 +4,8 @@
 ## Sisällysluettelo
 * [Asiakastarina]()
 * [Sidosryhmäkuva](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
-* [Profiilikuvaukset](profiilikuvaukset)
-* [Asiakaspolku]()
+* [Profiilikuvaukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#profiilikuvaukset-profile-descriptions)
+* [Asiakaspolku](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
