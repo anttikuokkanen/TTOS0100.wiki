@@ -53,19 +53,6 @@ Työn tarkoituksena on tuottaa sapluuna opinnäytetöiden arviointijärjestelmä
 
 ![](https://i.imgur.com/Qtn5mjc.png)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Opinnäytetyöprosessin etenemistä on mahdollista seurata tuotteen avulla | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Tuote on selkeä ja helppokäyttöinen | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vain oikeutetut käyttäjät pystyvät käyttämään tuotetta | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Tuotteella on tuki eri käyttöalustoille | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Tuotteen käyttö ei ole rajoitettu käyttöpaikkaan | Mikä osa-alue | Kuka vastaa |
-| GENREQ006 | Opinnäytetyön arviointi digitalisoituu täysin | Mikä osa-alue | Kuka vastaa | 
-
-
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
@@ -80,6 +67,17 @@ Työn tarkoituksena on tuottaa sapluuna opinnäytetöiden arviointijärjestelmä
 | Käyttötapaus LOREM IPSUM3 | [Use Case 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
 | Käyttötapaus LOREM IPSUM3 | [Use Case 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
 
+## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+
+
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| GENREQ001 | Opinnäytetyöprosessin etenemistä on mahdollista seurata tuotteen avulla | Mikä osa-alue | Kuka vastaa | 
+| GENREQ002 | Tuote on selkeä ja helppokäyttöinen | Mikä osa-alue | Kuka vastaa | 
+| GENREQ003 | Vain oikeutetut käyttäjät pystyvät käyttämään tuotetta | Mikä osa-alue | Kuka vastaa | 
+| GENREQ004 | Tuotteella on tuki eri käyttöalustoille | Mikä osa-alue | Kuka vastaa | 
+| GENREQ005 | Tuotteen käyttö ei ole rajoitettu käyttöpaikkaan | Mikä osa-alue | Kuka vastaa |
+| GENREQ006 | Opinnäytetyön arviointi digitalisoituu täysin | Mikä osa-alue | Kuka vastaa | 
 
 
 
