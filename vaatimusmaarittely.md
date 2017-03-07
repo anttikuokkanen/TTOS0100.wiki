@@ -42,7 +42,6 @@ Työn tarkoituksena on tuottaa sapluuna opinnäytetöiden arviointijärjestelmä
 
 [Tästä sidosryhmiin](https://github.com/anttikuokkanen/TTOS0100/wiki/sidosryhm%C3%A4t)
 
-![](https://i.imgur.com/PoYD7kX.png)
 
 ## Profiilikuvaukset (Profile descriptions)
 
