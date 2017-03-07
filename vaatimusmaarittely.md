@@ -37,9 +37,6 @@ Työn tarkoituksena on tuottaa sapluuna opinnäytetöiden arviointijärjestelmä
 
 
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
-
 
 ## Sidosryhmäkuva (Stakeholder map)
 
