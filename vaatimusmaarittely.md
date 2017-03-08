@@ -90,9 +90,9 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 |:-:|:-:|:-:|:-:|
 | REQ001 | Opinnäytetyöaihe-ehdotuksen hyväksyntä sähköisesti |
 | REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti |
-| REQ003 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Kirjautunut ohjaaja näkee ohjattavan oppilaansa työn tilan | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Kirjautunut oppilas näkee oman työnsä tilan | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille |
+| REQ004 | Kirjautunut ohjaaja näkee ohjattavan oppilaansa työn tilan |
+| REQ005 | Kirjautunut oppilas näkee oman työnsä tilan |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
