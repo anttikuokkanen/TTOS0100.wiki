@@ -72,14 +72,14 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Opinnäytetyöprosessin etenemistä on mahdollista seurata tuotteen avulla | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Tuote on selkeä ja helppokäyttöinen | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vain oikeutetut käyttäjät pystyvät käyttämään tuotetta | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Tuotteella on tuki eri käyttöalustoille | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Tuotteen käyttö ei ole rajoitettu käyttöpaikkaan | Mikä osa-alue | Kuka vastaa |
-| GENREQ006 | Opinnäytetyön arviointi digitalisoituu täysin | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Opinnäytetyöprosessin etenemistä on mahdollista seurata tuotteen avulla | 
+| GENREQ002 | Tuote on selkeä ja helppokäyttöinen |
+| GENREQ003 | Vain oikeutetut käyttäjät pystyvät käyttämään tuotetta |
+| GENREQ004 | Tuotteella on tuki eri käyttöalustoille |
+| GENREQ005 | Tuotteen käyttö ei ole rajoitettu käyttöpaikkaan |
+| GENREQ006 | Opinnäytetyön arviointi digitalisoituu täysin |
 
 
 
@@ -101,44 +101,44 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 ### Suorituskyky? (Performance)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Sivu latautuu alle 500ms | Suorituskyky | Kuka vastaa | 
-| REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Sivu latautuu alle 500ms |
+| REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä |
+| REQ00x | Vaatimus? | Suorituskyky |
 
 ### Luotettavuus?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Säännölliset varmuuskopiot | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Säännölliset varmuuskopiot |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
 
 
 ### Tietoturva?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | HTTPS käytössä | Tietoturva | Kuka vastaa | 
-| REQ00x | Sivustolle kirjautuminen | Tietoturva | Kuka vastaa | 
-| REQ00x | Vahva suojaus palvelunestohyökkäyksiä vastaan | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | HTTPS käytössä |
+| REQ00x | Sivustolle kirjautuminen |
+| REQ00x | Vahva suojaus palvelunestohyökkäyksiä vastaan |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
 
 ### Käytettävyys
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |
 
 
 ## Palvelu MockUp-prototyyppi
