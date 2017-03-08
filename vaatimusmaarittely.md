@@ -88,8 +88,8 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Opinnäytetyöaihe-ehdotuksen hyväksyntä sähköisesti | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Opinnäytetyöaihe-ehdotuksen hyväksyntä sähköisesti |
+| REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti |
 | REQ003 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Kirjautunut ohjaaja näkee ohjattavan oppilaansa työn tilan | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Kirjautunut oppilas näkee oman työnsä tilan | Mikä osa-alue | Kuka vastaa | 
