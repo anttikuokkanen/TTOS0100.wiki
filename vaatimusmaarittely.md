@@ -35,7 +35,9 @@ Vaatimusmäärittelyn toimittaa kyberturvallisuuden opiskelija Antti Kuokkanen
 
 ## Asiakastarina
 
+Auvo on hyvässä vauhdissa kohti tavoitettaan valmistua suunniteltua nopeammassa aikataulussa. Hän löysi opinnäytetyöaiheen kesätyöpaikan kautta, ja koulutusvastaavan hyväksyttyä aihe-ehdotuksen Auvo on työstänyt oppariaan kuumeisesti. Ohjaava opettaja on antanut kehitysehdotuksia työstämistä varten, ja monen korjatun version jälkeen ohjaaja näyttää vihreää valoa jatkolle. Auvo on tuottamassa työtään otolliseen aikaan, sillä Jyväskylän ammattikorkeakoulun ICT-alalla ollaan kokeilemassa sähköista opinnäytetyön arviointia.
 
+Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, työn tilaaja, 1. ohjaaja ja 2. ohjaaja saavat automaattisesti kutsun sähköisen arviointilomakkeen täyttöön. Näiden osapuolien suorittama arvionti tuottaa tarvittavan materiaalin arvointipalaveria varten. Auvo on luonnollisesti tehnyt työnsä hienosti, ja pohdintojen jälkeen sieltähän pamahti arvosanaksi solidi 4! Koskaan ennen opinnäytetyön arviointia ei ole koettu yhtä mutkattomaksi prosessiksi, ja järjestelmän käyttöönottoa laajemminkin aletaan pohtia.
 
 
 ## Sidosryhmät
