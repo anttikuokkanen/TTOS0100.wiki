@@ -3,9 +3,9 @@
 
 ![](https://i.imgur.com/cv9QVrn.png)
 
-  * Jarno Purnu
-  * Jarno on 28 vuotias tradenomi
+  * Auvo Ilmarinen
+  * Auvo on 23 vuotias insinööriopiskelija
 
-* Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa. Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla. Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+* Hän on uuttera opiskelija, ja aikoo valmistua opinnoistaan etuajassa kolmessa vuodessa. Auvo asuu lähellä koulua tyttöystävänsä kanssa, ja tämä sijainti mahdollistaa erityisen tehokkaan opiskelun. Opintojen ohessa Auvo harrastaa monipuolisesti liikuntaa. Hän on ohjaajalle mukava tapaus, sillä Auvo hoitaa hommat hyvin ja ajallaan.
 
-* Arvo: Uskalikot, vaikuttajat
+* Arvo: Tarmokkuus, "One of the good guys"
