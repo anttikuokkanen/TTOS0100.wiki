@@ -23,15 +23,15 @@ Työn tarkoituksena on tuottaa sapluuna opinnäytetöiden arviointijärjestelmä
 
 ### Palvelukuvaus
 
-
+Palvelun on määrä digitalisoida ja yhdenmukaistaa nykyinen opinnäytetöiden arviointijärjestelmä. Arviointi tapahtuu täyttämällä JAMKin sähköisessä muodossa oleva arviointilomake.
 
 ### Vaatimusmäärittelytyön tilaaja
 
- 
+Työn tilaaja on kyberturvallisuuslinjan koulutusvastaava Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-
+Vaatimusmäärittelyn toimittaa kyberturvallisuuden opiskelija Antti Kuokkanen
 
 ## Asiakastarina
 
