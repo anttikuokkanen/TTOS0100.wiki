@@ -86,7 +86,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Opinnäytetyöaihe-ehdotuksen hyväksyntä sähköisesti |
 | REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti |
