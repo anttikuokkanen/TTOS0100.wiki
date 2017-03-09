@@ -12,4 +12,4 @@
 
 
 
-![](http://i.imgur.com/9lYU063.jpg {width=40px})
+<img src="http://i.imgur.com/9lYU063.jpg" "width=40px">
