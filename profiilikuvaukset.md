@@ -49,8 +49,8 @@
 
 <img src="http://i.imgur.com/PoWp82x.png" width="200">
 
-* Mielikki Vehnänjyvä
-* Mielikki on 39 vuotias opettaja
+* Remu Kotilainen
+* Remu on 61 vuotias opettaja
 
 * Parasta Mielikin mielestä opettajana olemisessa on se, kun saa nähdä opiskelijoiden kehittymisen. 
 
