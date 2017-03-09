@@ -1,1 +1,1 @@
-asd
+Opinnäytetyön esitarkastus 1. ohjaajan toimesta
