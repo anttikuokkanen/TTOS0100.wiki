@@ -40,9 +40,9 @@
 * Mielikki Vehnänjyvä
 * Mielikki on 39 vuotias opettaja
 
-* Parasta Mielikin mielestä opettajana olemisessa on se, kun saa nähdä opiskelijoiden kehittymisen. 
+* Parasta Mielikin mielestä opettajana olemisessa on se, kun saa nähdä opiskelijoiden kehittymisen. Mielikki pitää Dynamolla käytössä olevista moderneista laitteista, ja on oppinut käyttämään niitä kiitettävästi opettajavuosiensa aikana. Hän suhtautuu tulevaan sähköiseen arviointijärjestelmään innokkain ja odottavin tunnelmin. On jo aikakin, että antiikkinen järjestelmä uudistetaan!
 
-* Arvot: Anarkia, Brassailu
+* Arvot: Kokeilunhalu, Ystävällisyys, Kärsivällisyys
 
 
 <br />
@@ -61,7 +61,7 @@
 
 <img src="http://i.imgur.com/6BjJRL7.png" width="200">
 
-* Mielikki Vehnänjyvä
+* Irmeli Ikirouta
 * Mielikki on 39 vuotias opettaja
 
 * Parasta Mielikin mielestä opettajana olemisessa on se, kun saa nähdä opiskelijoiden kehittymisen. 
