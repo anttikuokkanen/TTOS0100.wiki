@@ -8,7 +8,7 @@
 
 * Hän on uuttera opiskelija, ja aikoo valmistua opinnoistaan etuajassa kolmessa vuodessa. Auvo asuu lähellä koulua tyttöystävänsä kanssa, ja tämä sijainti mahdollistaa erityisen tehokkaan opiskelun. Opintojen ohessa Auvo harrastaa monipuolisesti liikuntaa. Hän on ohjaajalle mukava tapaus, sillä Auvo hoitaa hommat hyvin ja ajallaan.
 
-* Arvo: Tarmokkuus, "One of the good guys"
+* Arvot: Tarmokkuus, itsestään huolehtiminen
 
 <br />
 
@@ -19,4 +19,4 @@
 
 * Tätä kaveria ei vaan jaksaisi kiinnostaa. Ei sitten kertakaikkiaan. Tai kiinnostaa kyllä, muttei koulunkäynti. Jepen kalenteri täyttyy sohvalla makoilusta, tietokoneella idlailusta, pelailusta ja ajoittaisista oluenmaistajaisista. Silloin harvoin kun Jeppe vaivautuu koululle, tunti kuluu lähinnä puhelinta selatessa ja twitchin suosikkistreamaajaa seuratessa. Jepen valmistuminen tulee olemaan haaste, ja hän tietää sen itsekin.
 
-* Arvo: Hedonismi, nautiskelu, "mañana mañana"
+* Arvot: Hedonismi, nautiskelu, "mañana mañana"
