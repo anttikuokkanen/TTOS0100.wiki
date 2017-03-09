@@ -11,7 +11,5 @@
 * Arvo: Tarmokkuus, "One of the good guys"
 
 
-
-
-
+/p
 <img src="http://i.imgur.com/9lYU063.jpg" width="200">
