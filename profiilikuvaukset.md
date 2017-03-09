@@ -47,7 +47,7 @@
 
 <br />
 
-<img src="http://i.imgur.com/JJbHi8q.png" width="200">
+<img src="http://i.imgur.com/PoWp82x.png" width="200">
 
 * Mielikki Vehnänjyvä
 * Mielikki on 39 vuotias opettaja
