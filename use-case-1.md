@@ -6,7 +6,7 @@ Opinnäytetyön esitarkastus 1. ohjaajan toimesta
 
 ###Laatija	Antti Kuokkanen
 
-  * Päiväys / Versio	9.3.2017, versio 0.1
+  * Päiväys 9.3.2017 / Versio 0.1
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	
