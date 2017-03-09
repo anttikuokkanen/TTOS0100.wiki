@@ -15,47 +15,50 @@
 * [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
-
+<br />
 ## Johdatus
 
 Työn tarkoituksena on tuottaa sapluuna opinnäytetöiden arviointijärjestelmän toteutukseen. 
 
-
+<br />
 ### Palvelukuvaus
 
 Palvelun on määrä digitalisoida ja yhdenmukaistaa nykyinen opinnäytetöiden arviointijärjestelmä. Arviointi tapahtuu täyttämällä JAMKin sähköisessä muodossa oleva arviointilomake.
 
+<br />
 ### Vaatimusmäärittelytyön tilaaja
 
 Työn tilaaja on kyberturvallisuuslinjan koulutusvastaava Karo Saharinen
 
+<br />
 ### Vaatimusmäärittelyn toimittaja
 
 Vaatimusmäärittelyn toimittaa kyberturvallisuuden opiskelija Antti Kuokkanen
 
+<br />
 ## Asiakastarina
 
 Auvo on hyvässä vauhdissa kohti tavoitettaan valmistua suunniteltua nopeammassa aikataulussa. Hän löysi opinnäytetyöaiheen kesätyöpaikan kautta, ja koulutusvastaavan hyväksyttyä aihe-ehdotuksen Auvo on työstänyt oppariaan kuumeisesti. Ohjaava opettaja on antanut kehitysehdotuksia työstämistä varten, ja monen korjatun version jälkeen ohjaaja näyttää vihreää valoa jatkolle. Auvo on tuottamassa työtään otolliseen aikaan, sillä Jyväskylän ammattikorkeakoulun ICT-alalla ollaan kokeilemassa sähköista opinnäytetyön arviointia.
 
 Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, työn tilaaja, 1. ohjaaja ja 2. ohjaaja saavat automaattisesti kutsun sähköisen arviointilomakkeen täyttöön. Näiden osapuolien suorittama arvionti tuottaa tarvittavan materiaalin arvointipalaveria varten. Auvo on luonnollisesti tehnyt työnsä hienosti, ja pohdintojen jälkeen sieltähän pamahti arvosanaksi solidi 4! Koskaan ennen opinnäytetyön arviointia ei ole koettu yhtä mutkattomaksi prosessiksi, ja järjestelmän käyttöönottoa laajemminkin aletaan pohtia.
 
-
+<br />
 ## Sidosryhmät
 
 [Tästä sidosryhmiin](https://github.com/anttikuokkanen/TTOS0100/wiki/sidosryhm%C3%A4t)
 
-
+<br />
 ## Profiilikuvaukset
 
 [Tästä profiilikuvauksiin](https://github.com/anttikuokkanen/TTOS0100/wiki/profiilikuvaukset)
 
 
-
+<br />
 ## Asiakaspolku
 
 ![](https://i.imgur.com/Qtn5mjc.png)
 
-
+<br />
 ## Yleiset käyttötapaukset
 
 [Use case 1: Opinnäytetyön esitarkastus 1. ohjaajan toimesta](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-1)
@@ -70,6 +73,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | Käyttötapaus LOREM IPSUM3 | [Use Case 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
 | Käyttötapaus LOREM IPSUM3 | [Use Case 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
 
+<br />
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
@@ -83,7 +87,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | GENREQ006 | Opinnäytetyön arviointi digitalisoituu täysin |
 
 
-
+<br />
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
@@ -95,10 +99,10 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ004 | Kirjautunut ohjaaja näkee ohjattavan oppilaansa työn tilan |
 | REQ005 | Kirjautunut oppilas näkee oman työnsä tilan |
 
-
+<br />
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
+<br />
 ### Suorituskyky? (Performance)
 
 
@@ -108,6 +112,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä |
 | REQ00x | Vaatimus? | Suorituskyky |
 
+<br />
 ### Luotettavuus?
 
 
@@ -117,7 +122,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
 
-
+<br />
 ### Tietoturva?
 
 
@@ -130,6 +135,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
 
+<br />
 ### Käytettävyys
 
 
@@ -141,12 +147,12 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
 
-
+<br />
 ## Palvelu MockUp-prototyyppi
 
 
 
-
+<br />
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
@@ -161,7 +167,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
-
+<br />
 ## Julkaisun suunnitelma
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
