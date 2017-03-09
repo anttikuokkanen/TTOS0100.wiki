@@ -5,7 +5,7 @@
 * [Asiakastarina](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#asiakastarina)
 * [Sidosryhmät](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4t)
 * [Profiilikuvaukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#profiilikuvaukset)
-* [Asiakaspolku](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
+* [Asiakaspolku](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
