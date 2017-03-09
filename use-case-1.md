@@ -4,9 +4,9 @@ Opinnäytetyön esitarkastus 1. ohjaajan toimesta
 
 ![](http://i.imgur.com/sVdHeNN.png)
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	Antti Kuokkanen
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
+  * Päiväys / Versio	9.3.2017, versio 0.1
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	
