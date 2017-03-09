@@ -45,18 +45,18 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 [Tästä sidosryhmiin](https://github.com/anttikuokkanen/TTOS0100/wiki/sidosryhm%C3%A4t)
 
 
-## Profiilikuvaukset (Profile descriptions)
+## Profiilikuvaukset
 
 [Tästä profiilikuvauksiin](https://github.com/anttikuokkanen/TTOS0100/wiki/profiilikuvaukset)
 
 
 
-## Asiakaspolku (Customer Journey)
+## Asiakaspolku
 
 ![](https://i.imgur.com/Qtn5mjc.png)
 
 
-## Yleiset käyttötapaukset (General Use Cases)
+## Yleiset käyttötapaukset
 
 
 ![](http://i.imgur.com/sVdHeNN.png)
