@@ -12,8 +12,8 @@ Opinnäytetyön esitarkastus 1. ohjaajan toimesta
 	
 ### Käyttäjäroolit
 
-  * rooli 1	Oppilas	Luku- ja kirjoitusoikeudet
-  * rooli 2	1. Ohjaaja	Luku- ja kirjoitusoikeudet
+  * rooli 1: Oppilas Luku- ja kirjoitusoikeudet
+  * rooli 2: 1. Ohjaaja	Luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot	
 
