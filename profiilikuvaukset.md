@@ -3,8 +3,8 @@
 
 ![](https://i.imgur.com/cv9QVrn.png)
 
-  * Auvo Ilmarinen
-  * Auvo on 28 vuotias insinööriopiskelija
+* Auvo Ilmarinen
+* Auvo on 28 vuotias insinööriopiskelija
 
 * Hän on uuttera opiskelija, ja aikoo valmistua opinnoistaan etuajassa kolmessa vuodessa. Auvo asuu lähellä koulua tyttöystävänsä kanssa, ja tämä sijainti mahdollistaa erityisen tehokkaan opiskelun. Opintojen ohessa Auvo harrastaa monipuolisesti liikuntaa. Hän on ohjaajalle mukava tapaus, sillä Auvo hoitaa hommat hyvin ja ajallaan.
 
@@ -14,8 +14,8 @@
 
 <img src="http://i.imgur.com/9lYU063.jpg" width="200">
 
-  * Jeppe Suonsalmi
-  * Jeppe on 18 vuotias ensimmäisen vuoden IT-opiskelija
+* Jeppe Suonsalmi
+* Jeppe on 18 vuotias ensimmäisen vuoden IT-opiskelija
 
 * Tätä kaveria ei vaan jaksaisi kiinnostaa. Ei sitten kertakaikkiaan. Tai kiinnostaa kyllä, muttei koulunkäynti. Jepen kalenteri täyttyy sohvalla makoilusta, tietokoneella idlailusta, pelailusta ja ajoittaisista oluenmaistajaisista. Silloin harvoin kun Jeppe vaivautuu koululle, tunti kuluu lähinnä puhelinta selatessa ja twitchin suosikkistreamaajaa seuratessa. Jepen valmistuminen tulee olemaan haaste, ja hän tietää sen itsekin.
 
@@ -26,8 +26,8 @@
 
 <img src="http://i.imgur.com/zrSZt28.png" width="200">
 
-  * Sven Österbotten
-  * Sven on 24 vuotias IT-opiskelija
+* Sven Österbotten
+* Sven on 24 vuotias IT-opiskelija
 
 * Svenillä on pahat mielessä. Hän on hankkinut kouluaikanaan hyvät taidot eettisen hakkeroinnin maailmaan, mutta johtuen luontaisista taipumuksistaan hänellä on suuri houkutus käyttää niitä epäeettisiin tarkoituksiin. Yksi Svenin mielessä siintävistä kohteista on Jamkin vastavalmistunut sähköinen opinnäytetöiden arviointijärjestelmä. Tämä on hyvä esimerkki siitä, miksi tietoturvan täytyy olla uudessa järjestelmässä kunnossa.
 
@@ -37,9 +37,9 @@
 
 <img src="http://i.imgur.com/JJbHi8q.png" width="200">
 
-  * Sven Österbotten
-  * Sven on 24 vuotias IT-opiskelija
+* Mielikki Vehnänjyvä
+* Mielikki on 39 vuotias opettaja
 
-* Svenillä on pahat mielessä. Hän on hankkinut kouluaikanaan hyvät taidot eettisen hakkeroinnin maailmaan, mutta johtuen luontaisista taipumuksistaan hänellä on suuri houkutus käyttää niitä epäeettisiin tarkoituksiin. Yksi Svenin mielessä siintävistä kohteista on Jamkin vastavalmistunut sähköinen opinnäytetöiden arviointijärjestelmä. Tämä on hyvä esimerkki siitä, miksi tietoturvan täytyy olla uudessa järjestelmässä kunnossa.
+* 
 
 * Arvot: Anarkia, Brassailu
