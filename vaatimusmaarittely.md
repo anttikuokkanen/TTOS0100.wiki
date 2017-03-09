@@ -6,7 +6,7 @@
 * [Sidosryhmät](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4t)
 * [Profiilikuvaukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#profiilikuvaukset)
 * [Asiakaspolku](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#asiakaspolku)
-* [Yleinen käyttötapaus]()
+* [Yleiset käyttötapaukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset)
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
