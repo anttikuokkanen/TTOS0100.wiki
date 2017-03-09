@@ -52,9 +52,9 @@
 * Remu Kotilainen
 * Remu on 61 vuotias opettaja
 
-* Parasta Mielikin mielestä opettajana olemisessa on se, kun saa nähdä opiskelijoiden kehittymisen. 
+* Remu on vanhan liiton mies. Hänen mielestään yhteiskunta on kehittymässä vastenmieliseen suuntaan, eivätkä tämän vuosituhannen pullamössö-nuoret pysty selvästikään auttamaan asiaa. Pitkä opettajan ura antaa näkökulmaa asioihin. Miksi käytännössä kaikki täytyy tehdä tietokoneilla? Toista oli hänen nuoruudessaan. Silloin miehet olivat rautaa, ja laivat puuta. Ja vielä jokin sähköinen arviointijärjestelmä, anna mun kaikki kestää...
 
-* Arvot: Anarkia, Brassailu
+* Arvot: Menneisyys, talvisodan henki
 
 
 <br />
@@ -62,8 +62,8 @@
 <img src="http://i.imgur.com/6BjJRL7.png" width="200">
 
 * Irmeli Ikirouta
-* Mielikki on 39 vuotias opettaja
+* Irmeli on 46 vuotias toimitusjohtaja
 
-* Parasta Mielikin mielestä opettajana olemisessa on se, kun saa nähdä opiskelijoiden kehittymisen. 
+* Irmeli on jämäkkä nainen, jolla on lyhyt pinna. Hän ei voi sietää vetkuttelua, selkärangattomuutta, eikä varsinkaan minkäänlaisia selityksiä. Yllättäen(?) Irmelillä on upseeritausta, joka takaa hänelle loistavat organisointitaidot. Kunhan sähköisen arviointijärjestelmän ohjeistus on kunnossa, niin Irmeli hoitaa toimeksiantajan roolin arvostelussa ongelmitta. Beta-testaukseen Irmeliä ei kannata pyytää.
 
-* Arvot: Anarkia, Brassailu
+* Arvot: Aikataulutus, Se-mitä-luvataan-se-pitää
