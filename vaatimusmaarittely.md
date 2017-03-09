@@ -74,7 +74,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Opinnäytetyöprosessin etenemistä on mahdollista seurata tuotteen avulla | 
+| GENREQ001 | Arviointiprosessin etenemistä on mahdollista seurata tuotteen avulla | 
 | GENREQ002 | Tuote on selkeä ja helppokäyttöinen |
 | GENREQ003 | Vain oikeutetut käyttäjät pystyvät käyttämään tuotetta |
 | GENREQ004 | Tuotteella on tuki eri käyttöalustoille |
