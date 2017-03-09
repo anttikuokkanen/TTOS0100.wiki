@@ -48,7 +48,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 [Tästä sidosryhmiin](https://github.com/anttikuokkanen/TTOS0100/wiki/sidosryhm%C3%A4t)
 
-<br />
+
 ## Profiilikuvaukset
 
 [Tästä profiilikuvauksiin](https://github.com/anttikuokkanen/TTOS0100/wiki/profiilikuvaukset)
