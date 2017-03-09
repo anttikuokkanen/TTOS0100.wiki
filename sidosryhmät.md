@@ -1,4 +1,4 @@
-## Sidosryhmäkuva (Stakeholder map)
+## Sidosryhmäkuva
 
 [Takaisin](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely)
 
