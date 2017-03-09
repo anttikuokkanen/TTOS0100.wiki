@@ -10,11 +10,10 @@ Opinnäytetyön esitarkastus 1. ohjaajan toimesta
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Oppilas	Luku- ja kirjoitusoikeudet
+  * rooli 2	1. Ohjaaja	Luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot	
 
