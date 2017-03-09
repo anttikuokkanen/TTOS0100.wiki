@@ -59,7 +59,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 ## Yleiset käyttötapaukset (General Use Cases)
 
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/UseCase%20-%20Imgur.png)
+![](http://i.imgur.com/sVdHeNN.png)
 
 | Käyttötapaus | Linkki | Muuta |
 |:-:|:-:|:-:|
