@@ -58,6 +58,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 ## Yleiset käyttötapaukset
 
+[Use case 1: Opinnäytetyön esitarkastus 1. ohjaajan toimesta](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-1)
 
 ![](http://i.imgur.com/sVdHeNN.png)
 
