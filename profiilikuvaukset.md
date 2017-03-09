@@ -12,4 +12,4 @@
 
 
 
-![](http://i.imgur.com/9lYU063.jpg width=50px)
+![](http://i.imgur.com/9lYU063.jpg {width=40px})
