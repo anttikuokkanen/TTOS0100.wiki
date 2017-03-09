@@ -12,4 +12,4 @@
 
 
 
-<img src="http://i.imgur.com/9lYU063.jpg" "width=40">
+<img src="http://i.imgur.com/9lYU063.jpg" width="40">
