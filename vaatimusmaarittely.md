@@ -66,6 +66,8 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 ![](http://i.imgur.com/sVdHeNN.png)
 
+[Use case 2: XXX](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-2)
+
 | Käyttötapaus | Linkki | Muuta |
 |:-:|:-:|:-:|
 | Käyttötapaus LOREM IPSUM1 | [Use Case 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
