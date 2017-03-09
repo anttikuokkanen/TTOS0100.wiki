@@ -32,3 +32,14 @@
 * Svenillä on pahat mielessä. Hän on hankkinut kouluaikanaan hyvät taidot eettisen hakkeroinnin maailmaan, mutta johtuen luontaisista taipumuksistaan hänellä on suuri houkutus käyttää niitä epäeettisiin tarkoituksiin. Yksi Svenin mielessä siintävistä kohteista on Jamkin vastavalmistunut sähköinen opinnäytetöiden arviointijärjestelmä. Tämä on hyvä esimerkki siitä, miksi tietoturvan täytyy olla uudessa järjestelmässä kunnossa.
 
 * Arvot: Anarkia, Brassailu
+
+<br />
+
+<img src="http://i.imgur.com/JJbHi8q.png" width="200">
+
+  * Sven Österbotten
+  * Sven on 24 vuotias IT-opiskelija
+
+* Svenillä on pahat mielessä. Hän on hankkinut kouluaikanaan hyvät taidot eettisen hakkeroinnin maailmaan, mutta johtuen luontaisista taipumuksistaan hänellä on suuri houkutus käyttää niitä epäeettisiin tarkoituksiin. Yksi Svenin mielessä siintävistä kohteista on Jamkin vastavalmistunut sähköinen opinnäytetöiden arviointijärjestelmä. Tämä on hyvä esimerkki siitä, miksi tietoturvan täytyy olla uudessa järjestelmässä kunnossa.
+
+* Arvot: Anarkia, Brassailu
