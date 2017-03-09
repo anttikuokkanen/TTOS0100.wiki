@@ -31,7 +31,7 @@
 
 * Svenillä on pahat mielessä. Hän on hankkinut kouluaikanaan hyvät taidot eettisen hakkeroinnin maailmaan, mutta johtuen luontaisista taipumuksistaan hänellä on suuri houkutus käyttää niitä epäeettisiin tarkoituksiin. Yksi Svenin mielessä siintävistä kohteista on Jamkin tuleva sähköinen opinnäytetöiden arviointijärjestelmä. Tämä on hyvä esimerkki siitä, miksi tietoturvan täytyy olla uudessa järjestelmässä kunnossa.
 
-* Arvot: Anarkia, Brassailu
+* Arvot: Anarkia, brassailu
 
 <br />
 
@@ -66,4 +66,4 @@
 
 * Irmeli on jämäkkä nainen, jolla on lyhyt pinna. Hän ei voi sietää vetkuttelua, selkärangattomuutta, eikä varsinkaan minkäänlaisia selityksiä. Yllättäen(?) Irmelillä on upseeritausta, joka takaa hänelle loistavat organisointitaidot. Kunhan sähköisen arviointijärjestelmän ohjeistus on kunnossa, niin Irmeli hoitaa toimeksiantajan roolin arvostelussa ongelmitta. Beta-testaukseen Irmeliä ei kannata pyytää.
 
-* Arvot: Aikataulutus, Se-mitä-luvataan-se-pitää
+* Arvot: Aikataulutus, se-mitä-luvataan-se-pitää
