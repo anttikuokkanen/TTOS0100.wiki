@@ -23,9 +23,12 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa oppilas on saanut opinn�
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
+  * 1	Opiskelija lähettää opinnäytetyönsä arviointijärjestelmään
+  * 2	1. Ohjaaja saa tiedon lähetyksesta, ja kuittaa vastaanottaneensa sen
+  * 3	Luettuaan työn ohjaaja joko:
+        A) Lähettää sen eteenpäin kattavaan, kaikkien osapuolien tekemään arviointiin
+        B) Palauttaa työn opiskelijalle korjausehotustensa kera
+
 (P1)
   * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
   * 5	
