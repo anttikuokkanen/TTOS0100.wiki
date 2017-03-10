@@ -26,8 +26,8 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa oppilas on saanut opinn�
   * 1	Opiskelija lähettää opinnäytetyönsä arviointijärjestelmään
   * 2	1. Ohjaaja saa tiedon lähetyksesta, ja kuittaa vastaanottaneensa sen
   * 3	Luettuaan työn ohjaaja joko:
-        A) Lähettää sen eteenpäin kattavaan, kaikkien osapuolien tekemään arviointiin
-        B) Palauttaa työn opiskelijalle korjausehotustensa kera
+        </br>A) Lähettää sen eteenpäin kattavaan, kaikkien osapuolien tekemään arviointiin
+        </br>B) Palauttaa työn opiskelijalle korjausehotustensa kera
 
 (P1)
   * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
