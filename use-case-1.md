@@ -9,8 +9,7 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa oppilas on saanut opinn�
 ###Laatija	Antti Kuokkanen
 
   * Päiväys 9.3.2017 / Versio 0.1
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+
 	
 ### Käyttäjäroolit
 
