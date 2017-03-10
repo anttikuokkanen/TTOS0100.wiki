@@ -16,10 +16,11 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa oppilas on saanut opinn�
   * rooli 1: Oppilas - Luku- ja kirjoitusoikeudet
   * rooli 2: 1. Ohjaaja	- Luku- ja kirjoitusoikeudet
 
-### Esitiedot/ehdot	
+### Esitiedot/ehdot
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+	
+* Oppilaan täytyy olla kirjautuneena arviointijärjestelmään, jotta työn lähetys onnistuu. Ohjaajan täytyy olla kirjaututuneen järjestelmään, jotta hän voi kuitata työn vastaanotetuksi ja tutustua työhön
+
 
 ### Käyttötapauksen kuvaus
 
