@@ -69,7 +69,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 ![](http://i.imgur.com/IItz8Ue.png)
 
 <br />
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
 
 | Id | Vaatimuksen kuvaus |
@@ -83,7 +83,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 
 <br />
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+## Palveluun liittyvät toiminnalliset vaatimukset
 
 
 | Id | Vaatimuksen kuvaus |
@@ -95,11 +95,9 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ005 | Kirjautunut oppilas näkee oman työnsä tilan |
 
 <br />
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
+## Palveluun liittyvät ei-toiminnalliset vaatimukset
 <br />
-### Suorituskyky? (Performance)
-
+### Suorituskyky
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
@@ -107,7 +105,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä |
 
 <br />
-### Luotettavuus?
+### Luotettavuus
 
 
 | Id | Vaatimuksen kuvaus |
@@ -115,7 +113,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Vähintään päivittäiset varmuuskopiot |
 
 <br />
-### Tietoturva?
+### Tietoturva
 
 
 | Id | Vaatimuksen kuvaus |
