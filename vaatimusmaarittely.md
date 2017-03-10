@@ -107,7 +107,6 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 |:-:|:-:|:-:|:-:|
 | REQ00x | Sivu latautuu alle 500ms |
 | REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä |
-| REQ00x | Vaatimus? | Suorituskyky |
 
 <br />
 ### Luotettavuus?
@@ -116,8 +115,6 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vähintään päivittäiset varmuuskopiot |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
 
 <br />
 ### Tietoturva?
@@ -128,9 +125,6 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | HTTPS käytössä |
 | REQ00x | Sivustolle kaksivaiheinen kirjautuminen |
 | REQ00x | Vahva suojaus palvelunestohyökkäyksiä vastaan |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
 
 <br />
 ### Käytettävyys
