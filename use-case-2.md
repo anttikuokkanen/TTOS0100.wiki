@@ -8,13 +8,16 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa ohjaaja on merkinnyt opi
 
 ###Laatija	Antti Kuokkanen
 
-  * Päiväys 9.3.2017 / Versio 0.1
+  * Päiväys 10.3.2017 / Versio 0.1
 
 	
 ### Käyttäjäroolit
 
-  * rooli 1: Oppilas - Luku- ja kirjoitusoikeudet
-  * rooli 2: 1. Ohjaaja	- Luku- ja kirjoitusoikeudet
+  * rooli 1: 1. ohjaaja - Luku- ja kirjoitusoikeudet
+  * rooli 2: oppilas	- Luku- ja kirjoitusoikeudet
+  * rooli 3: vertaisarvioija - Luku- ja kirjoitusoikeudet
+  * rooli 4: tilaaja	- Luku- ja kirjoitusoikeudet
+  * rooli 5: 2. ohjaaja - Luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot
 
