@@ -13,10 +13,10 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa ohjaaja on merkinnyt opi
 	
 ### Käyttäjäroolit
 
-  * rooli 1: 1. ohjaaja - Luku- ja kirjoitusoikeudet
-  * rooli 2: oppilas	- Luku- ja kirjoitusoikeudet
-  * rooli 3: vertaisarvioija - Luku- ja kirjoitusoikeudet
-  * rooli 4: tilaaja	- Luku- ja kirjoitusoikeudet
+  * rooli 1: oppilas	- Luku- ja kirjoitusoikeudet
+  * rooli 2: vertaisarvioija - Luku- ja kirjoitusoikeudet
+  * rooli 3: tilaaja	- Luku- ja kirjoitusoikeudet
+  * rooli 4: 1. ohjaaja - Luku- ja kirjoitusoikeudet
   * rooli 5: 2. ohjaaja - Luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot
