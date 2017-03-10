@@ -41,4 +41,4 @@ Lopputuloksena opinnäytetyöprosessi edistyy. Joko opiskelijalle annettujen kor
 
 ### Käyttötiheys
 
-Esitarkastus suoritetaan niin monta kertaa, kunnes 1. ohjaaja siirtää työn eteenpäin
+Esitarkastus suoritetaan niin monta kertaa uudistetuilla työn versioilla, kunnes 1. ohjaaja siirtää työn eteenpäin
