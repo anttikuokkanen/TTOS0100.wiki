@@ -22,7 +22,7 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa ohjaaja on merkinnyt opi
 ### Esitiedot/ehdot
 
 	
-* Oppilaan täytyy olla kirjautuneena arviointijärjestelmään, jotta työn lähetys onnistuu. Ohjaajan täytyy olla kirjaututuneen järjestelmään, jotta hän voi kuitata työn vastaanotetuksi ja tutustua työhön
+* 1. ohjaajan täytyy olla kirjautuneen arviointijärjestelmään, jotta hän voi lähettää työn eteenpäin arvioitavaksi. Jotta arvioijat pystyvät arvioimaan työn, heidän täytyy myös olla kirjautuneina järjestelmään
 
 
 ### Käyttötapauksen kuvaus
