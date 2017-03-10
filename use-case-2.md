@@ -29,9 +29,7 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa ohjaaja on merkinnyt opi
 
   * 1:	Ohjaaja merkitsee opinnäytetyön valmiiksi arviointiin
   * 2:	1. Ohjaaja, 2. ohjaaja, opiskelija, vertaisarvioija sekä tilaaja saavat tiedon odottavasta arvioinnista, ja kuittaa vastaanottaneensa sen
-  * 3:	Luettuaan työn ohjaaja joko:
-        <br /> A) Lähettää sen eteenpäin kattavaan, kaikkien osapuolien tekemään arviointiin
-        <br /> B) Palauttaa työn opiskelijalle korjausehotustensa kera
+  * 3:	1. Ohjaaja näkee omassa kirjautumisnäkymässään, ovatko muut arvioijat antaneet arvionsa työstä
 
 ### Poikkeukset
  
