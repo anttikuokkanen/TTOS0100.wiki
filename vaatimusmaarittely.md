@@ -121,7 +121,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Säännölliset varmuuskopiot |
+| REQ00x | Vähintään päivittäiset varmuuskopiot |
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
 
