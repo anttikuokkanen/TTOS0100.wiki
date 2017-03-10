@@ -33,7 +33,7 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa ohjaaja on merkinnyt opi
 
 ### Poikkeukset
  
-Tiedonsiirtovirhe: Opiskelija on siirtämässä tekemäänsä opinnäytetyötä arviointijärjestelmään, mutta tapahtuma katkeaa tiedonsiirtovirheeseen. Järjestelmä pyytää opiskelijaa tekemään siirron uudelleen.
+Yhteysvirhe: 1. ohjaaja on siirtämässä opinnäytetyötä eteenpäin arviointijärjestelmässä, mutta tapahtuma katkeaa yhteysvirheeseen. Järjestelmä pyytää ohjaajaa tekemään siirron uudelleen.
 
 	
 ### Lopputulos	
