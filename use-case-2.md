@@ -41,4 +41,4 @@ Lopputuloksena opinnäytetyöprosessi saa arvioinnin kaikilta osapuolilta.
 
 ### Käyttötiheys
 
-1. ohjaaja seuraa arvioinnin etenemistä, kunnes kaikki osapuolet ovat antaneet oman arvionsa.
+Ohjaaja seuraa arvioinnin etenemistä, kunnes kaikki osapuolet ovat antaneet oman arvionsa.
