@@ -68,6 +68,8 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 [Use case 2: Arviointien etenemisen seuraaminen 1. ohjaajan toimesta](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-2)
 
+![](http://i.imgur.com/IItz8Ue.png)
+
 | Käyttötapaus | Linkki | Muuta |
 |:-:|:-:|:-:|
 | Käyttötapaus LOREM IPSUM1 | [Use Case 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
