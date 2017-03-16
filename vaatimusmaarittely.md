@@ -36,6 +36,7 @@ Työn tilaaja on kyberturvallisuuslinjan koulutusvastaava Karo Saharinen
 Vaatimusmäärittelyn toimittaa kyberturvallisuuden opiskelija Antti Kuokkanen
 
 <br />
+
 ## Asiakastarina
 
 Auvo on hyvässä vauhdissa kohti tavoitettaan valmistua suunniteltua nopeammassa aikataulussa. Hän löysi opinnäytetyöaiheen kesätyöpaikan kautta, ja koulutusvastaavan hyväksyttyä aihe-ehdotuksen Auvo on työstänyt oppariaan kuumeisesti. Ohjaava opettaja on antanut kehitysehdotuksia työstämistä varten, ja monen korjatun version jälkeen ohjaaja näyttää vihreää valoa jatkolle. Auvo on tuottamassa työtään otolliseen aikaan, sillä Jyväskylän ammattikorkeakoulun ICT-alalla ollaan kokeilemassa sähköista opinnäytetyön arviointia.
@@ -43,6 +44,7 @@ Auvo on hyvässä vauhdissa kohti tavoitettaan valmistua suunniteltua nopeammass
 Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, työn tilaaja, 1. ohjaaja ja 2. ohjaaja saavat automaattisesti kutsun sähköisen arviointilomakkeen täyttöön. Näiden osapuolien suorittama arvionti tuottaa tarvittavan materiaalin arvointipalaveria varten. Auvo on luonnollisesti tehnyt työnsä hienosti, ja pohdintojen jälkeen sieltähän pamahti arvosanaksi solidi 4! Koskaan ennen opinnäytetyön arviointia ei ole koettu yhtä mutkattomaksi prosessiksi, ja järjestelmän käyttöönottoa laajemminkin aletaan pohtia.
 
 <br />
+
 ## Sidosryhmät
 
 [Tästä sidosryhmiin](https://github.com/anttikuokkanen/TTOS0100/wiki/sidosryhm%C3%A4t)
@@ -54,11 +56,13 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 
 <br />
+
 ## Asiakaspolku
 
 ![](https://i.imgur.com/Qtn5mjc.png)
 
 <br />
+
 ## Yleiset käyttötapaukset
 
 [Use case 1: Opinnäytetyön esitarkastus 1. ohjaajan toimesta](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-1)
@@ -70,6 +74,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 ![](http://i.imgur.com/IItz8Ue.png)
 
 <br />
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
 
@@ -84,6 +89,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 
 <br />
+
 ## Palveluun liittyvät toiminnalliset vaatimukset
 
 
@@ -96,8 +102,10 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ005 | Kirjautunut oppilas näkee oman työnsä tilan |
 
 <br />
+
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 <br />
+
 ### Suorituskyky
 
 | Id | Vaatimuksen kuvaus |
@@ -106,6 +114,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä |
 
 <br />
+
 ### Luotettavuus
 
 
@@ -114,6 +123,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Vähintään päivittäiset varmuuskopiot |
 
 <br />
+
 ### Tietoturva
 
 
@@ -136,11 +146,13 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Vaatimus? |
 
 <br />
+
 ## Palvelu MockUp-prototyyppi
 
 
 
 <br />
+
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
@@ -156,6 +168,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 
 <br />
+
 ## Julkaisun suunnitelma
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
