@@ -112,6 +112,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ002 | Palvelulla on tuki eri käyttöalustoille |
 | REQ003 | Palvelun käyttö ei ole rajattu JAMK:in verkkoon |
 | REQ004 | Palvelun täytyy olla käytettävissä vähintään 99% ajasta |
+| REQ005 | Palvelun tulee olla selkeä ja helppokäyttöinen |
 
 <br />
 
