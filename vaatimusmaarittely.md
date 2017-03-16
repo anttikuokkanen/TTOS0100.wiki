@@ -82,9 +82,6 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 |:-:|:-:|
 | GENREQ001 | Arviointiprosessin etenemistä on mahdollista seurata tuotteen avulla | 
 | GENREQ002 | Tuote on selkeä ja helppokäyttöinen |
-
-
-
 | GENREQ007 | Opinnäytetyön arviointi digitalisoituu täysin |
 
 
@@ -98,11 +95,12 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti |
 | REQ003 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille |
 | REQ004 | Vain kirjautuneet käyttäjät pystyvät käyttämään tuotetta |
-| REQ005 | Tuotteen käyttö ei ole rajattu JAMK:in verkkoon |
-| REQ006 | Tuotteella on tuki eri käyttöalustoille |
+| REQ005 | Palvelun käyttö ei ole rajattu JAMK:in verkkoon |
+| REQ006 | Palvelulla on tuki eri käyttöalustoille |
 | REQ007 | Työtä täytyy pystyä lukemaan suoraan arviointijärjestelmässä |
 | REQ008 | Kirjautunut ohjaaja näkee ohjattavan oppilaansa työn tilan |
 | REQ009 | Kirjautunut oppilas näkee oman työnsä tilan |
+| REQ010 | Palvelun kieltä on mahdollista vaihtaa |
 
 <br />
 
