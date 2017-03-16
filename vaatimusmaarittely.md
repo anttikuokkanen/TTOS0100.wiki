@@ -79,7 +79,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | GENREQ001 | Arviointiprosessin etenemistä on mahdollista seurata tuotteen avulla | 
 | GENREQ002 | Tuote on selkeä ja helppokäyttöinen |
 | GENREQ003 | Vain oikeutetut käyttäjät pystyvät käyttämään tuotetta |
@@ -109,7 +109,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 ### Suorituskyky
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Sivu latautuu alle 500ms |
 | REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä |
 
@@ -119,7 +119,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Vähintään päivittäiset varmuuskopiot |
 
 <br />
@@ -128,7 +128,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | HTTPS käytössä |
 | REQ00x | Sivustolle kaksivaiheinen kirjautuminen |
 | REQ00x | Vahva suojaus palvelunestohyökkäyksiä vastaan |
@@ -139,7 +139,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? |
