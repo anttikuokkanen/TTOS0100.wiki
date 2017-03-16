@@ -91,9 +91,9 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ001 | Opinnäytetyöaihe-ehdotuksen hyväksyntä sähköisesti |
+| REQ001 | Opinnäytetyöaihe-ehdotus voidaan hyväksyä sähköisesti |
 | REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti |
-| REQ003 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille |
+
 | REQ004 | Vain kirjautuneet käyttäjät pystyvät käyttämään tuotetta |
 | REQ005 | Palvelun käyttö ei ole rajattu JAMK:in verkkoon |
 | REQ006 | Palvelulla on tuki eri käyttöalustoille |
@@ -105,7 +105,14 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 <br />
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
+
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ003 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille |
+
 <br />
+
+
 
 ### Suorituskyky
 
