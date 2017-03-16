@@ -6,7 +6,7 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa oppilas on saanut opinn�
 
 ![](http://i.imgur.com/sVdHeNN.png)
 
-###Laatija	Antti Kuokkanen
+### Laatija	Antti Kuokkanen
 
   * Päiväys 9.3.2017 / Versio 0.1
 
