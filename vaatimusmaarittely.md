@@ -134,18 +134,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Sivustolle kaksivaiheinen kirjautuminen |
 | REQ00x | Vahva suojaus palvelunestohyökkäyksiä vastaan |
 
-<br />
 
-### Käytettävyys
-
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
 
 <br />
 
