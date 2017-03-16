@@ -94,6 +94,8 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ001 | Opinnäytetyöaihe-ehdotus voidaan hyväksyä sähköisesti |
 | REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti |
 | REQ003 | Vain kirjautuneet käyttäjät pystyvät käyttämään tuotetta |
+| REQ004 | Työn ohjaajia on mahdollista vaihtaa palvelussa |
+| REQ005 | Palvelun pitää ilmoittaa, mikäli odottaa käyttäjältä toimenpiteitä |
 | REQ006 | Työtä täytyy pystyä lukemaan suoraan arviointijärjestelmässä |
 | REQ007 | Kirjautunut ohjaaja näkee ohjattavan oppilaansa työn tilan |
 | REQ008 | Kirjautunut oppilas näkee oman työnsä tilan |
