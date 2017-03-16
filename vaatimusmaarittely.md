@@ -73,17 +73,6 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 ![](http://i.imgur.com/IItz8Ue.png)
 
-<br />
-
-## Tuotteen yleisiä vaatimuksia ja rajoituksia
-
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| GENREQ001 | Arviointiprosessin etenemistä on mahdollista seurata tuotteen avulla | 
-| GENREQ002 | Tuote on selkeä ja helppokäyttöinen |
-| GENREQ007 | Opinnäytetyön arviointi digitalisoituu täysin |
-
 
 <br />
 
