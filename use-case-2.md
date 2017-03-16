@@ -6,7 +6,7 @@ Käyttötapauksen tarkoitus on kuvata tilannetta, jossa ohjaaja on merkinnyt opi
 
 ![](http://i.imgur.com/IItz8Ue.png)
 
-###Laatija	Antti Kuokkanen
+### Laatija	Antti Kuokkanen
 
   * Päiväys 10.3.2017 / Versio 0.1
 
