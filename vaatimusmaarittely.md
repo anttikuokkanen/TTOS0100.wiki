@@ -131,7 +131,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ00x | HTTPS käytössä |
-| REQ00x | Sivustolle kaksivaiheinen kirjautuminen |
+| REQ00x | Kirjautuminen, esim. JAMK:in tunnuksilla |
 | REQ00x | Vahva suojaus palvelunestohyökkäyksiä vastaan |
 
 
