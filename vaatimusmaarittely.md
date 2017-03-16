@@ -94,7 +94,6 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 
 | Id | Vaatimuksen kuvaus |
-
 | REQ001 | Opinnäytetyöaihe-ehdotuksen hyväksyntä sähköisesti |
 | REQ002 | Opinnäytetyön arviointikutsu lähetetään automaattisesti |
 | REQ003 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille |
@@ -134,6 +133,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ00x | Vahva suojaus palvelunestohyökkäyksiä vastaan |
 
 <br />
+
 ### Käytettävyys
 
 
