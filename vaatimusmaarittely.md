@@ -111,7 +111,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ001 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille |
 | REQ002 | Palvelulla on tuki eri käyttöalustoille |
 | REQ003 | Palvelun käyttö ei ole rajattu JAMK:in verkkoon |
-| REQ004 | Palvelunn täytyy olla käytettävissä vähintään 99% ajasta |
+| REQ004 | Palvelun täytyy olla käytettävissä vähintään 99% ajasta |
 
 <br />
 
