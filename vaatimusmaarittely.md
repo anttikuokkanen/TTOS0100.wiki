@@ -151,9 +151,9 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 ## Tärkeimmät ominaisuudet
 
-* [Työn lataaminen järjestelmään](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md)
-* [Arviointien tilan seuranta](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md)
-* [Automaattinen kutsu arvioinnin tekoon](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md)
+* [Työn lataaminen järjestelmään](https://github.com/anttikuokkanen/TTOS0100/wiki/ominaisuus-1)
+* [Arviointien tilan seuranta](https://github.com/anttikuokkanen/TTOS0100/wiki/ominaisuus-2)
+* [Automaattinen kutsu arvioinnin tekoon](https://github.com/anttikuokkanen/TTOS0100/wiki/ominaisuus-3)
 
 
 <br />
