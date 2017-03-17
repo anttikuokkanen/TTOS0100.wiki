@@ -66,6 +66,8 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 ## Tarttumapintakuvaus
 
+![](http://i.imgur.com/76OObcp.png)
+
 ## Yleiset käyttötapaukset
 
 [Use case 1: Opinnäytetyön esitarkastus 1. ohjaajan toimesta](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-1)
