@@ -29,7 +29,7 @@ Opiskelija lataa tekemänsä opinnäytetyön arviointijärjestelmään odottamaa
 * Tiedoston maksimikoko on 10mb
 
 
-### Ominaisuuuteen liittyävät testitapaukset
+### Ominaisuuteen liittyävät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
