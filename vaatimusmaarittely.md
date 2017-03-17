@@ -9,7 +9,7 @@
 * [Tarttumapintakuvaus](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#tarttumapintakuvaus)
 * [Yleiset käyttötapaukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset)
 * [Toiminnalliset vaatimukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
-* [Ei-toiminnalliset vaatimukset]()
+* [Ei-toiminnalliset vaatimukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
