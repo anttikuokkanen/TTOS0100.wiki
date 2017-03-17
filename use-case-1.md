@@ -1,8 +1,9 @@
 ### Use case 1: Opinnäytetyön esitarkastus 1. ohjaajan toimesta
 
+[Takaisin](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely)
+
 Käyttötapauksen tarkoitus on kuvata tilannetta, jossa oppilas on saanut opinnäytetyönsä sellaiseen kuntoon, että sen voi lähettää esiarviointiin 1. ohjaavalle opettajalle. Oppilas jättää X-versiossa olevan työnsä arvointialustalle, jonka jälkeen ohjaaja kuittaa saaneensa version. Ohjaaja lukee työn, ja mikäli kokee sen olevan valmis, lähettää sen eteenpäin useamman käyttäjän arviointia varten. Mikäli työ ei ole riittävän valmis, ohjaaja jättää tästä opiskelijalle ilmoituksen korjauskehotusten kera.
 
-[Takaisin](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely)
 
 ![](http://i.imgur.com/sVdHeNN.png)
 
