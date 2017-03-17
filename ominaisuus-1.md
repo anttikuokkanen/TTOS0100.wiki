@@ -12,8 +12,6 @@ Opiskelija lataa tekemänsä opinnäytetyön arviointijärjestelmään odottamaa
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
 * [Use case 1](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-1)
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
