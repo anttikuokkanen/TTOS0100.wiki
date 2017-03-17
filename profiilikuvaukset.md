@@ -19,7 +19,7 @@
 
 * Tätä kaveria ei vaan jaksaisi kiinnostaa. Ei sitten kertakaikkiaan. Tai kiinnostaa kyllä, muttei koulunkäynti. Jepen kalenteri täyttyy sohvalla makoilusta, tietokoneella idlailusta, pelailusta ja ajoittaisista oluenmaistajaisista. Silloin harvoin kun Jeppe vaivautuu koululle, tunti kuluu lähinnä puhelinta selatessa ja twitchin suosikkistreamaajaa seuratessa. Jepen valmistuminen tulee olemaan haaste, ja hän tietää sen itsekin.
 
-* Arvot: Hedonismi, nautiskelu, "mañana mañana"
+* Arvot: Hedonismi, rötväys, "mañana mañana"
 
 
 <br />
