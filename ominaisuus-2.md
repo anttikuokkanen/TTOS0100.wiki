@@ -25,8 +25,7 @@ Kun 1. ohjaaja on merkinnyt opinnäytetyön valmiiksi arviointeja varten, järje
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Järjestelmä hyväksyy vain valitut tiedostomuodot
-* Tiedoston maksimikoko on 10mb
+* Järjestelmällä on yhteys eri käyttäjien suorittamien toimintojen välillä
 
 
 ### Ominaisuuteen liittyävät testitapaukset
