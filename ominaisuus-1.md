@@ -16,8 +16,6 @@ Opiskelija lataa tekemänsä opinnäytetyön arviointijärjestelmään odottamaa
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-[MockUp]()
-
 ![](http://i.imgur.com/0Y2Puoc.png)
 
 
