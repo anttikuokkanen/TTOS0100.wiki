@@ -10,7 +10,7 @@
 Opiskelija lataa tekemänsä opinnäytetyön arviointijärjestelmään odottamaan käsittelyä. Lataus onnistuu joko paikalliselta laitteelta, tai Onedrive-pilvipalvelusta. Työn täytyy olla muotoa .doc, .docx tai .pdf
 
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
 * [Use case 1](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-1)
 
