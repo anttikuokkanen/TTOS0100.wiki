@@ -144,7 +144,8 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 ## MockUp-prototyyppi
 
-[Prototyyppi](https://www.fluidui.com/editor/live/preview/p_GKDgDVVNWlWQX5mBDJQuVrIov1PMdf8P.1490037679679)
+[Prototyyppi: opiskelijanäkymä](https://www.fluidui.com/editor/live/preview/p_GKDgDVVNWlWQX5mBDJQuVrIov1PMdf8P.1490037679679)
+[Prototyyppi: 1. ohjaajan näkymä](https://www.fluidui.com/editor/live/preview/p_Fvgph1o18cCfgTr9p4CnByw0TZAnk5G5.1490053825424)
 
 
 <br />
