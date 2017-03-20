@@ -24,12 +24,11 @@ Kun 1. ohjaaja on merkinnyt opinnäytetyön valmiiksi arviointeja varten, tieto 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Latausvaiheessa esiin tulee valintaikkuna, jossa valitaan mistä tiedosto haetaan
+* Järjestelmä ilmoittaa 1. ohjaavalle opettajalle, että kutsu arviointiin on lähetetty asianomaisille arvioijille
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Järjestelmä hyväksyy vain valitut tiedostomuodot
-* Tiedoston maksimikoko on 10mb
+* Järjestelmään täytyy olla merkittynä asianomaiset arvioijat
 
 
 ### Ominaisuuteen liittyävät testitapaukset
