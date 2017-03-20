@@ -39,10 +39,3 @@ Opiskelija lataa tekemänsä opinnäytetyön arviointijärjestelmään odottamaa
 | [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
 | [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
 | [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-
-
-###  Aikataulu
-
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
