@@ -10,7 +10,7 @@
 Kun 1. ohjaaja on merkinnyt opinnäytetyön valmiiksi arviointeja varten, järjestelmässä näkee kunkin arvostelijan antaman arvion tilan. Eli näkee, onko kyseinen henkilö suorittanut arvioinnin
 
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
 * [Use case 2](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-2)
 
