@@ -1,4 +1,4 @@
-## Ominaisuus 3: Automaattisen kutsun lähettäminen arvioinnin suorittamista varten
+## Ominaisuus 3: Automaattinen kutsu arvioinnin tekoon
 
 [Takaisin](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely)
 
