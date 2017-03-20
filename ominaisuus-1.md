@@ -18,7 +18,7 @@ Opiskelija lataa tekemänsä opinnäytetyön arviointijärjestelmään odottamaa
 
 [MockUp]()
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](http://i.imgur.com/0Y2Puoc.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
