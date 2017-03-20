@@ -1,4 +1,4 @@
-## Ominaisuus 2: Työn arviointien seuraaminen
+## Ominaisuus 2: Arviointien tilan seuranta
 
 [Takaisin](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely)
 
