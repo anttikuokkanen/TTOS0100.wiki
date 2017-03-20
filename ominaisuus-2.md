@@ -7,12 +7,12 @@
 
 ### Kuvaus
 
-Opiskelija lataa tekemänsä opinnäytetyön arviointijärjestelmään odottamaan käsittelyä. Lataus onnistuu joko paikalliselta laitteelta, tai Onedrive-pilvipalvelusta. Työn täytyy olla muotoa .doc, .docx tai .pdf
+Kun 1. ohjaaja on merkinnyt opinnäytetyön valmiiksi arviointeja varten, järjestelmässä näkee kunkin arvostelijan antaman arvion tilan. Eli näkee, onko kyseinen henkilö suorittanut arvioinnin
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-* [Use case 1](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-1)
+* [Use case 2](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-2)
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -21,7 +21,7 @@ Opiskelija lataa tekemänsä opinnäytetyön arviointijärjestelmään odottamaa
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Latausvaiheessa esiin tulee valintaikkuna, jossa valitaan mistä tiedosto haetaan
+* Järjestelmässä on näkyvissä taulukko, johon tulee merkintä ilmoittamaan kunkin arvostelijan suoritettamaa arviointia
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
