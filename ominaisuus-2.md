@@ -23,7 +23,7 @@ Kun 1. ohjaaja on merkinnyt opinnäytetyön valmiiksi arviointeja varten, järje
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Järjestelmässä on näkyvissä taulukko, johon tulee merkintä ilmoittamaan kunkin arvostelijan suoritettamaa arviointia
+* Järjestelmässä on näkyvissä taulukko, johon tulee merkintä ilmoittamaan kunkin arvostelijan suorittaman arvioinnin tilaa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
