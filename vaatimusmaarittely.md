@@ -12,7 +12,7 @@
 * [Ei-toiminnalliset vaatimukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
 * [MockUp](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-ominaisuudet)
-* [Testitapaukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#tunnistetut-riskit-ja-testikohteet)
+* [Testitapaukset](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#testitapaukset)
 
 <br />
 
@@ -160,7 +160,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 <br />
 
 
-# Testitapaukset
+## Testitapaukset
 
 * [Testitapaus 1](https://github.com/anttikuokkanen/TTOS0100/wiki/testitapaus-1)
 * [Testitapaus 2](https://github.com/anttikuokkanen/TTOS0100/wiki/testitapaus-2)
