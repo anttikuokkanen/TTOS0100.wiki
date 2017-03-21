@@ -19,7 +19,8 @@ Kun 1. ohjaaja on merkinnyt opinnäytetyön valmiiksi arviointeja varten, tieto 
 
 [MockUp]()
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](http://i.imgur.com/4JHkE1O.png)
+![](http://i.imgur.com/pTbT1L1.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
