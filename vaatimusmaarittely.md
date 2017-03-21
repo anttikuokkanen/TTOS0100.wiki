@@ -160,7 +160,10 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 <br />
 
 
-# Tunnistetut riskit ja testikohteet
+# Testitapaukset
 
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
+* [Testitapaus 1](https://github.com/anttikuokkanen/TTOS0100/wiki/testitapaus-1)
+* [Testitapaus 2](https://github.com/anttikuokkanen/TTOS0100/wiki/testitapaus-2)
+* [Testitapaus 3](https://github.com/anttikuokkanen/TTOS0100/wiki/testitapaus-3)
+* [Testitapaus 4](https://github.com/anttikuokkanen/TTOS0100/wiki/testitapaus-4)
+* [Testitapaus 5](https://github.com/anttikuokkanen/TTOS0100/wiki/testitapaus-5)
