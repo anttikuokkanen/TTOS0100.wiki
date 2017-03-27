@@ -22,7 +22,7 @@ Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisä�
 * Palvelu käytettävissä, ei tarvitse vielä olla julkisessa verkossa
 * Kuormituksen seuraaminen mahdollista
 * Tunnukset olemassa jolla järjestelmään kirjaudutaan
-* Aajanmittaus mahdollista
+* Ajanmittaus mahdollista
 
 ### Testiaskeleet (Test Steps)
 
