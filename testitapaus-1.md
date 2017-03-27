@@ -33,10 +33,6 @@ Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisä�
 | 2. Kirjaudu järjestelmään | Alle sekunnin latausaika |
 | 3. Kokeile liikkua eri sivujen välillä | Alle sekunnin latausaika |
 
-### Huomioitava testin aikana
-
- *  Kirjautumisen aikana näyttö ei välky
- *  Tervetuloviesti ilmestyy välittömästi (alle 1s)
 
 ### Testin lopputilanne (End-State)
 
