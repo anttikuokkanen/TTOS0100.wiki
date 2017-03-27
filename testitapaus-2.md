@@ -15,7 +15,7 @@ Varmistetaan, että palvelua käytettäessä käyttöliittymä näkyy oikean kok
 
 ### Linkit
 
-  * Vaatimus: [REQ011:]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset) Käyttöliittymä skaalautuu oikein erikokoisille ruuduille   
+  * Vaatimus: [REQ011]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
 
 ### Alkutilanne (Pre-state): 
 
