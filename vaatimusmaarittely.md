@@ -101,11 +101,11 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ001 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille |
-| REQ002 | Palvelulla on tuki eri käyttöalustoille |
-| REQ003 | Palvelun käyttö ei ole rajattu JAMK:in verkkoon |
-| REQ004 | Palvelun täytyy olla käytettävissä vähintään 99% ajasta |
-| REQ005 | Palvelun tulee olla selkeä ja helppokäyttöinen |
+| REQ011 | Käyttöliittymä skaalautuu oikein erikokoisille ruuduille |
+| REQ012 | Palvelulla on tuki eri käyttöalustoille |
+| REQ013 | Palvelun käyttö ei ole rajattu JAMK:in verkkoon |
+| REQ014 | Palvelun täytyy olla käytettävissä vähintään 99% ajasta |
+| REQ015 | Palvelun tulee olla selkeä ja helppokäyttöinen |
 
 <br />
 
@@ -115,8 +115,8 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Sivu latautuu alle 1 sekunnissa |
-| REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä |
+| REQ016 | Sivu latautuu alle 1 sekunnissa |
+| REQ017 | Sivustolla voi olla samanaikaisesti satoja käyttäjiä |
 
 <br />
 
@@ -125,7 +125,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Vähintään päivittäiset varmuuskopiot |
+| REQ018 | Vähintään päivittäiset varmuuskopiot |
 
 <br />
 
@@ -134,9 +134,9 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | HTTPS käytössä |
-| REQ00x | Kirjautuminen, esim. JAMK:in tunnuksilla |
-| REQ00x | Vahva suojaus palvelunestohyökkäyksiä vastaan |
+| REQ019 | HTTPS käytössä |
+| REQ020 | Kirjautuminen, esim. JAMK:in tunnuksilla |
+| REQ021 | Vahva suojaus palvelunestohyökkäyksiä vastaan |
 
 
 
