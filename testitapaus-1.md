@@ -35,25 +35,19 @@ Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisä�
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ *  Kirjautumisen aikana näyttö ei välky
+ *  Tervetuloviesti ilmestyy välittömästi (alle 1s)
 
 ### Testin lopputilanne (End-State)
 
-esim 1:
- - Jokainen kirjaantuminen onnistui
-
-esim 2:
- - Järjestelmässä ei ole päällä kosteushälytystä
+* Sivujen latausajat ovat alle 1 sekunnin
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-esim 1:
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
+PASS Uuden sivun lataamiseen meni aikaa < 1 sekuntia
 
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+FAIL Uuden sivun lataamiseen meni aikaa  >= 1 sekuntia
 
 esim 2:
 
