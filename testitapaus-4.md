@@ -17,7 +17,7 @@ Varmistetaan, että palvelussa 1. ohjaaja näkee opinnäytetyön arvioijien suor
 
   * Vaatimus: [REQ007](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
   * Käyttötapaus: [Use case 2](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-2)
-  * Ominaisuus: [Ominaisuus 3](https://github.com/anttikuokkanen/TTOS0100/wiki/ominaisuus-3)   
+  * Ominaisuus: [Ominaisuus 2](https://github.com/anttikuokkanen/TTOS0100/wiki/ominaisuus-2)   
 
 ### Alkutilanne (Pre-state): 
 
