@@ -40,9 +40,9 @@ Kaikkien arvioijien tulee tehdä askeleet 1-4. Vain 1. ohjaaja tekee askeleet 5 
 
 ### Testin lopputilanne (End-State)
 
-* Kaikki arvioijat ovat saaneet sähköisen kutsun opinnäytetyön arvioinnin suorittamiseen
+* Arviointien tila päivittyy ohjaajan järjestelmässä sitä mukaa, kun arvioijat suorittavat arvioinnin
 
 ### Testin Pass/Fail kriteerit:
 
-* PASS: Kutsut ovat menneet perille
-* FAIL: Kutsut/kutsu eivät ole menneet perille
+* PASS: Kaikkien arviointien tila päivittyy oikein
+* FAIL: Arviointien tila ei päivity oikein
