@@ -91,7 +91,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 | REQ005 | Palvelun pitää ilmoittaa, mikäli odottaa käyttäjältä toimenpiteitä |
 | REQ006 | Työtä täytyy pystyä lukemaan suoraan arviointijärjestelmässä |
 | REQ007 | Kirjautunut ohjaaja näkee ohjattavan oppilaansa työn tilan |
-| REQ008 | Kirjautunut oppilas näkee oman työnsä tilan |
+| REQ008 | Kirjautunut oppilas pystyy lataamaan työnsä palveluun |
 | REQ009 | Palvelun kieltä on mahdollista vaihtaa |
 | REQ010 | Työ on mahdollista poistaa palvelusta |
 
