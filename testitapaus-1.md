@@ -33,16 +33,6 @@ Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisä�
 | 2. Kirjaudu järjestelmään | Alle sekunnin latausaika |
 | 3. Kokeile liikkua eri sivujen välillä | Alle sekunnin latausaika |
 
-
-esim 2:
-
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta kosteuden hälytysraja 50%:iin | Hälytysraja muuttuu näytöllä |
-| 2. Nosta kosteus yli 50%:in | Järjestelmä lähettää hälytyksen käyttäjälle |
-| 3. Laske kosteus alle 50%:in | Järjesteläm lähettää hälytyksen peruutuksen |
-
-
 ### Huomioitava testin aikana
 
 esim
