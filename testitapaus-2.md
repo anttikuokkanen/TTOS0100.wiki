@@ -7,7 +7,7 @@
 
 ### Testin kuvaus
 
-Tarkistetaan, että palvelu skaalautuu oikein erikokoisilla näytöillä käytettäessä
+Tarkistetaan, että palvelu skaalautuu oikein erikokoisille näytöille
 
 ### Testin tavoite
 
