@@ -7,31 +7,25 @@
 
 ### Testin kuvaus
 
-esim 1: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
-
-esim 2: Testataan kosteushälytyksen toiminta
+Tarkistetaan, että palvelussa uusi sivu latautuu alle 1 sekunnissa
 
 ### Testin tavoite
 
-esim 1: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
-
-esim2: Tarkistetaan, että järjestelmään voidaa asettaa hälytysraja kosteudelle ja että ko hälytysrajan ylittyessä hälytys lähetetään ennalta määriteltyyn numeroon.
+Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisään/seuraava/next" tms. painiketta klikattaessa alle 1 sekunnissa. Tätä testataan eri kuormitusasteilla
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Vaatimus: [REQ016]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#suorituskyky) Sivu latautuu alle 1 sekunnissa   
 
 ### Alkutilanne (Pre-state): 
 
-esim 1: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
-
-esim 2: Palvelu saavutettavissa, puhelinumero asetettu kosteushälytykseen
+* Palvelu käytettävissä, ei tarvitse vielä olla julkisessa verkossa
+* Kuormituksen seuraaminen mahdollista
+* Tunnukset olemassa jolla järjestelmään kirjaudutaan
+* Aajanmittaus mahdollista
 
 ### Testiaskeleet (Test Steps)
 
-esim 1:
 Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 | Testiaskel | Odotettu tulos |
