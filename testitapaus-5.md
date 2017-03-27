@@ -11,13 +11,13 @@ Tarkistetaan, että opiskelija pystyy lataamaan työnsä järjestelmään
 
 ### Testin tavoite
 
-Varmistetaan, että palvelussa 1. ohjaaja näkee opinnäytetyön arvioijien suorittaman arvioinnin tilan, eli että onko kukin arvioija suorittanut arvioinnin.
+Varmistetaan, että palvelussa opiskelija pystyy lataamaan työnsä arviointijärjestelmään
 
 ### Linkit
 
-  * Vaatimus: [REQ007](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
-  * Käyttötapaus: [Use case 2](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-2)
-  * Ominaisuus: [Ominaisuus 2](https://github.com/anttikuokkanen/TTOS0100/wiki/ominaisuus-2)   
+  * Vaatimus: [REQ008](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
+  * Käyttötapaus: [Use case 1](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-1)
+  * Ominaisuus: [Ominaisuus 1](https://github.com/anttikuokkanen/TTOS0100/wiki/ominaisuus-1)   
 
 ### Alkutilanne (Pre-state): 
 
