@@ -44,9 +44,7 @@ Varmistetaan, ett채 palvelua k채ytett채ess채 uusi sivu latautuu "kirjaudu sis채�
 
 ### Testin Pass/Fail kriteerit:
 
-
 PASS Uuden sivun lataamiseen meni aikaa < 1 sekuntia
-
 FAIL Uuden sivun lataamiseen meni aikaa  >= 1 sekuntia
 
 esim 2:
