@@ -7,40 +7,41 @@
 
 ### Testin kuvaus
 
-Tarkistetaan, että palvelussa uusi sivu latautuu alle 1 sekunnissa
+Tarkistetaan, että palvelu skaalautuu oikein erikokoisilla näytöillä käytettäessä
 
 ### Testin tavoite
 
-Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisään/seuraava/next" tms. painiketta klikattaessa alle 1 sekunnissa. Tätä testataan simuloimalla maksimissaan 200 yhtäaikaista käyttäjää
+Varmistetaan, että palvelua käytettäessä käyttöliittymä näkyy oikean kokoisena ja valikot ryhmittyvät oikein
 
 ### Linkit
 
-  * Vaatimus: [REQ016:]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#suorituskyky) Sivu latautuu alle 1 sekunnissa   
+  * Vaatimus: [REQ011:]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset) Käyttöliittymä skaalautuu oikein erikokoisille ruuduille   
 
 ### Alkutilanne (Pre-state): 
 
 * Palvelu käytettävissä, ei tarvitse vielä olla julkisessa verkossa
-* Kuormituksen seuraaminen mahdollista
+* Käytettävissä eri laitteita (tietokone, puhelin, tabletti), jolla voidaan kokeilla palvelua
 * Tunnukset olemassa jolla järjestelmään kirjaudutaan
-* Aajanmittaus mahdollista
+
 
 ### Testiaskeleet (Test Steps)
 
+Toista seuraavat testiaskeleet eri laitteilla
 
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
-| 2. Kirjaudu järjestelmään | Alle sekunnin latausaika |
-| 3. Kokeile liikkua eri sivujen välillä | Alle sekunnin latausaika |
+| Testiaskel |
+| ---------- |
+| 1. Kirjaudu järjestelmään |
+| 2. Liiku eri sivujen välillä |
+
 
 ### Huomioitava testin aikana
 
- *  Kirjautumisen aikana näyttö ei välky
- *  Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ *  Tietokoneella tulee kokeilla vähintään kahta eri näytön resoluutiota
+
 
 ### Testin lopputilanne (End-State)
 
-* Sivujen latausajat ovat alle 1 sekunnin
+* Sivut näkyvät oikein kaikilla laitteilla
 
 ### Testin Pass/Fail kriteerit:
 
