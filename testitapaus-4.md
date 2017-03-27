@@ -27,7 +27,7 @@ Varmistetaan, että palvelussa 1. ohjaaja näkee opinnäytetyön arvioijien suor
 
 ### Testiaskeleet (Test Steps)
 
-Kaikkien arvioijien tulee tehdä seuraavat askeleet
+Kaikkien arvioijien tulee tehdä askeleet 1-4. Vain 1. ohjaaja tekee askeleen 5.
 
 | Testiaskel |
 | ---------- |
