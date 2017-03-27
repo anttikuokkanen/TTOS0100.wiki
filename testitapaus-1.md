@@ -44,11 +44,5 @@ Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisä�
 
 ### Testin Pass/Fail kriteerit:
 
-PASS Uuden sivun lataamiseen meni aikaa < 1 sekuntia
-FAIL Uuden sivun lataamiseen meni aikaa  >= 1 sekuntia
-
-esim 2:
-
-PASS: hälytysrajan pystyi asettamaan ja hälytys lähetettiin määriteltyyn numeroon rajan ylittyessä
-
-FAIL: hälytystä ei lähetetty
+*PASS Uuden sivun lataamiseen meni aikaa < 1 sekuntia
+*FAIL Uuden sivun lataamiseen meni aikaa  >= 1 sekuntia
