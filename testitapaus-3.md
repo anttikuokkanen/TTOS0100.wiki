@@ -34,16 +34,11 @@ Varmistetaan, että palvelu lähettää automaattisen kutsun opinnäytetyön arv
 | 2. Kun palvelu kysyy vahvistusta toiminnolle, vahvista | Kutsu arvioijille lähetetään |
 | 3. Varmistetaan arvioijilta, että he ovat vastaanottaneet kutsun | Kutsu arvioinnin tekoon on tullut perille |
 
-### Huomioitava testin aikana
-
- *  Kirjautumisen aikana näyttö ei välky
- *  Tervetuloviesti ilmestyy välittömästi (alle 1s)
-
 ### Testin lopputilanne (End-State)
 
-* Sivujen latausajat ovat alle 1 sekunnin
+* Kaikki arvioijat ovat saaneet sähköisen kutsun opinnäytetyön arvioinnin suorittamiseen
 
 ### Testin Pass/Fail kriteerit:
 
-* PASS: Uuden sivun lataamiseen meni aikaa < 1 sekuntia
-* FAIL: Uuden sivun lataamiseen meni aikaa  >= 1 sekuntia
+* PASS: Kutsut ovat menneet perille
+* FAIL: Kutsut/kutsu eivät ole menneet perille
