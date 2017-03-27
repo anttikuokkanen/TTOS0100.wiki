@@ -45,5 +45,5 @@ Toista seuraavat testiaskeleet eri laitteilla
 
 ### Testin Pass/Fail kriteerit:
 
-* PASS: Uuden sivun lataamiseen meni aikaa < 1 sekuntia
-* FAIL: Uuden sivun lataamiseen meni aikaa  >= 1 sekuntia
+* PASS: Sivut näkyvät oikein kaikilla laitteilla
+* FAIL: Sivut eivät näy oikein kaikilla laitteilla
