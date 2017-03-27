@@ -2,9 +2,8 @@
 
 [Takaisin](https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely)
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Antti Kuokkanen
+  * Luontipvm : 27.03.2017
 
 ### Testin kuvaus
 
