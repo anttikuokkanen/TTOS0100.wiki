@@ -115,7 +115,7 @@ Tässä vaiheessa kaikki arvioijat, eli työn tehnyt oppilas, vertaisarvioija, t
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Sivu latautuu alle 500ms |
+| REQ00x | Sivu latautuu alle 1 sekunnissa |
 | REQ00x | Sivustolla voi olla samanaikaisesti satoja käyttäjiä |
 
 <br />
