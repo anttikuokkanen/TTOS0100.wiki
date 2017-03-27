@@ -7,15 +7,17 @@
 
 ### Testin kuvaus
 
-Tarkistetaan, että palvelussa uusi sivu latautuu alle 1 sekunnissa
+Tarkistetaan, että palvelu lähettää automaattisen kutsun opinnäytetyön arvioijille
 
 ### Testin tavoite
 
-Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisään/seuraava/next" tms. painiketta klikattaessa alle 1 sekunnissa. Tätä testataan simuloimalla maksimissaan 200 yhtäaikaista käyttäjää
+Varmistetaan, että palvelu lähettää automaattisen kutsun opinnäytetyön arvioijille sen jälkeen, kun 1. ohjaaja on merkinnyt opinnäytetyön valmiiksi arviointiin
 
 ### Linkit
 
-  * Vaatimus: [REQ016:]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#suorituskyky) Sivu latautuu alle 1 sekunnissa   
+  * Vaatimus: [REQ016:]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#suorituskyky) Sivu latautuu alle 1 sekunnissa
+  * Käyttötapaus: [Use case 2](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-2)
+  * Ominaisuus: [Ominaisuus 3](https://github.com/anttikuokkanen/TTOS0100/wiki/ominaisuus-3)   
 
 ### Alkutilanne (Pre-state): 
 
