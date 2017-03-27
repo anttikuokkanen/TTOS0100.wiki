@@ -21,19 +21,18 @@ Varmistetaan, että palvelu lähettää automaattisen kutsun opinnäytetyön arv
 
 ### Alkutilanne (Pre-state): 
 
-* Palvelu käytettävissä, ei tarvitse vielä olla julkisessa verkossa
-* Kuormituksen seuraaminen mahdollista
-* Tunnukset olemassa jolla järjestelmään kirjaudutaan
-* Aajanmittaus mahdollista
+* Palvelu käytettävissä
+* Opiskelija on ladannut opinnäytetyön järjestelmään
+* Ohjaaja on kirjautunut järjestelmään
 
 ### Testiaskeleet (Test Steps)
 
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
-| 2. Kirjaudu järjestelmään | Alle sekunnin latausaika |
-| 3. Kokeile liikkua eri sivujen välillä | Alle sekunnin latausaika |
+| 1. Aseta opinnäytetyö "valmis arvioitavaksi"-tilaan | |
+| 2. Kun palvelu kysyy vahvistusta toiminnolle, vahvista | Kutsu arvioijille lähetetään |
+| 3. Varmistetaan arvioijilta, että he ovat vastaanottaneet kutsun | Kutsu arvioinnin tekoon on tullut perille |
 
 ### Huomioitava testin aikana
 
