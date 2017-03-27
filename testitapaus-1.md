@@ -15,7 +15,7 @@ Varmistetaan, ett채 palvelua k채ytett채ess채 uusi sivu latautuu "kirjaudu sis채�
 
 ### Linkit
 
-  * Vaatimus: [REQ016]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#suorituskyky) Sivu latautuu alle 1 sekunnissa   
+  * Vaatimus: [REQ016:]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#suorituskyky) Sivu latautuu alle 1 sekunnissa   
 
 ### Alkutilanne (Pre-state): 
 
