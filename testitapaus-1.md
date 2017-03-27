@@ -11,7 +11,7 @@ Tarkistetaan, että palvelussa uusi sivu latautuu alle 1 sekunnissa
 
 ### Testin tavoite
 
-Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisään/seuraava/next" tms. painiketta klikattaessa alle 1 sekunnissa. Tätä testataan eri kuormitusasteilla
+Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisään/seuraava/next" tms. painiketta klikattaessa alle 1 sekunnissa. Tätä testataan simuloimalla maksimissaan 200 yhtäaikaista käyttäjää
 
 ### Linkit
 
@@ -26,13 +26,13 @@ Varmistetaan, että palvelua käytettäessä uusi sivu latautuu "kirjaudu sisä�
 
 ### Testiaskeleet (Test Steps)
 
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
 | 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
-| 2. Mittaa kirjaantumiseen kuluva aika | |
-| 3. Kirjaudu ulos palvelusta | Palvelusta uloskirjautuminen onnistuu |
+| 2. Kirjaudu järjestelmään | Alle sekunnin latausaika |
+| 3. Kokeile liikkua eri sivujen välillä | Alle sekunnin latausaika |
+
 
 esim 2:
 
