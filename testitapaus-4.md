@@ -22,17 +22,20 @@ Varmistetaan, että palvelussa 1. ohjaaja näkee opinnäytetyön arvioijien suor
 ### Alkutilanne (Pre-state): 
 
 * Palvelu käytettävissä
-* Opiskelija on ladannut opinnäytetyön järjestelmään
-* Ohjaaja on kirjautunut järjestelmään
+* Ohjaaja on merkinnyt opinnäytetyön valmiiksi arviointiin
+
 
 ### Testiaskeleet (Test Steps)
 
+Kaikkien arvioijien tulee tehdä seuraavat askeleet
 
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta opinnäytetyö "valmis arvioitavaksi"-tilaan | |
-| 2. Kun palvelu kysyy vahvistusta toiminnolle, vahvista | Kutsu arvioijille lähtee automaattisesti |
-| 3. Varmistetaan arvioijilta, että he ovat vastaanottaneet kutsun | Kutsu arvioinnin tekoon on tullut perille |
+| Testiaskel |
+| ---------- |
+| 1. Kirjaudu järjestelmään |
+| 2. Avaa kyseisen opinnäytetyön arviointilomake |
+| 3. Täytä arviointi |
+| 4. Lähetä arviointi |
+| 5. Ohjaaja varmistaa arviointien tilan päivittymisen kirjautumalla omalle käyttäjätililleen |
 
 ### Testin lopputilanne (End-State)
 
