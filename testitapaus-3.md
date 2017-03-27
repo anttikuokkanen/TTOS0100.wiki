@@ -15,7 +15,7 @@ Varmistetaan, että palvelu lähettää automaattisen kutsun opinnäytetyön arv
 
 ### Linkit
 
-  * Vaatimus: [REQ016:]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#suorituskyky) Sivu latautuu alle 1 sekunnissa
+  * Vaatimus: [REQ016]( https://github.com/anttikuokkanen/TTOS0100/wiki/vaatimusmaarittely#suorituskyky)
   * Käyttötapaus: [Use case 2](https://github.com/anttikuokkanen/TTOS0100/wiki/use-case-2)
   * Ominaisuus: [Ominaisuus 3](https://github.com/anttikuokkanen/TTOS0100/wiki/ominaisuus-3)   
 
