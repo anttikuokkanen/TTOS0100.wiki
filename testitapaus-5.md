@@ -11,7 +11,7 @@ Tarkistetaan, että opiskelija pystyy lataamaan työnsä järjestelmään
 
 ### Testin tavoite
 
-Varmistetaan, että palvelussa opiskelija pystyy lataamaan työnsä arviointijärjestelmään
+Varmistetaan, että opiskelija pystyy lataamaan työnsä arviointijärjestelmään
 
 ### Linkit
 
