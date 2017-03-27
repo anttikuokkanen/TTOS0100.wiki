@@ -31,7 +31,7 @@ Varmistetaan, että palvelu lähettää automaattisen kutsun opinnäytetyön arv
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
 | 1. Aseta opinnäytetyö "valmis arvioitavaksi"-tilaan | |
-| 2. Kun palvelu kysyy vahvistusta toiminnolle, vahvista | Kutsu arvioijille lähetetään |
+| 2. Kun palvelu kysyy vahvistusta toiminnolle, vahvista | Kutsu arvioijille lähtee automaattisesti |
 | 3. Varmistetaan arvioijilta, että he ovat vastaanottaneet kutsun | Kutsu arvioinnin tekoon on tullut perille |
 
 ### Testin lopputilanne (End-State)
