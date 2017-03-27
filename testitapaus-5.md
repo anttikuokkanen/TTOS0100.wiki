@@ -22,27 +22,27 @@ Varmistetaan, että opiskelija pystyy lataamaan työnsä arviointijärjestelmä�
 ### Alkutilanne (Pre-state): 
 
 * Palvelu käytettävissä
-* Ohjaaja on merkinnyt opinnäytetyön valmiiksi arviointiin
+* Opiskelija on kirjautunut palveluun
 
 
 ### Testiaskeleet (Test Steps)
 
-Kaikkien arvioijien tulee tehdä askeleet 1-4. Vain 1. ohjaaja tekee askeleet 5 ja 6.
-
 | Testiaskel |
 | ---------- |
 | 1. Kirjaudu järjestelmään |
-| 2. Avaa kyseisen opinnäytetyön arviointilomake |
-| 3. Täytä arviointi |
-| 4. Lähetä arviointi |
-| 5. Ohjaaja kirjautuu tililleen |
-| 6. Ohjaaja varmistaa arviointien tilan päivittymisen |
+| 2. Valitse järjestelmään lähetettävä työ |
+| 3. Lähetä työ |
+
+
+### Huomioitava testin aikana
+
+Työn täytyy olla muotoa .doc, .docx tai .pdf
 
 ### Testin lopputilanne (End-State)
 
-* Arviointien tila päivittyy ohjaajan järjestelmässä sitä mukaa, kun arvioijat suorittavat arvioinnin
+* Opiskelija on lähettänyt opinnäytetyön järjestelmään
 
 ### Testin Pass/Fail kriteerit:
 
-* PASS: Kaikkien arviointien tila päivittyy oikein
-* FAIL: Arviointien tila ei päivity oikein
+* PASS: Työn lähetys on onnistunut
+* FAIL: Työn lähetys on epäonnistunut
