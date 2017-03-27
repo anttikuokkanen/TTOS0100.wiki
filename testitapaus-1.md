@@ -42,7 +42,7 @@ Varmistetaan, ett채 palvelua k채ytett채ess채 uusi sivu latautuu "kirjaudu sis채�
 
 * Sivujen latausajat ovat alle 1 sekunnin
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin Pass/Fail kriteerit:
 
 
 PASS Uuden sivun lataamiseen meni aikaa < 1 sekuntia
