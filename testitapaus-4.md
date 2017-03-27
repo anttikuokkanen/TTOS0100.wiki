@@ -27,7 +27,7 @@ Varmistetaan, että palvelussa 1. ohjaaja näkee opinnäytetyön arvioijien suor
 
 ### Testiaskeleet (Test Steps)
 
-Kaikkien arvioijien tulee tehdä askeleet 1-4. Vain 1. ohjaaja tekee askeleen 5.
+Kaikkien arvioijien tulee tehdä askeleet 1-4. Vain 1. ohjaaja tekee askeleet 5 ja 6.
 
 | Testiaskel |
 | ---------- |
@@ -35,8 +35,8 @@ Kaikkien arvioijien tulee tehdä askeleet 1-4. Vain 1. ohjaaja tekee askeleen 5.
 | 2. Avaa kyseisen opinnäytetyön arviointilomake |
 | 3. Täytä arviointi |
 | 4. Lähetä arviointi |
-| 6. Ohjaaja kirjautuu tililleen |
-| 7. Ohjaaja varmistaa arviointien tilan päivittymisen |
+| 5. Ohjaaja kirjautuu tililleen |
+| 6. Ohjaaja varmistaa arviointien tilan päivittymisen |
 
 ### Testin lopputilanne (End-State)
 
